@@ -1,0 +1,70 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Poker Phone</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <h1>Poker Phone</h1>
+        <p>Play poker to enter your phone number!</p>
+    </header>
+
+    <main>
+        <section id="phone">
+            <h2>Phone Number</h2>
+            <p id="phone-number">(___) ___-____</p>
+
+            <div id="digit-entry" hidden>
+                <label for="digit">Enter your next number:</label>
+                <input id="digit" type="text"
+                       inputmode="numeric" maxlength="1">
+                <button id="save-digit">Save Number</button>
+            </div>
+
+            <button id="submit" disabled>Submit Phone Number</button>
+        </section>
+
+        <section id="stats">
+            <p>Level: <span id="level">1</span></p>
+            <p>Streak: <span id="streak">0</span></p>
+            <p>Folds Left: <span id="folds">1</span></p>
+        </section>
+
+        <section id="poker-table">
+            <h2>Opponent</h2>
+            <p id="opponent-clue"></p>
+            <div id="opponent-cards" class="hand"></div>
+
+            <h2>Community Cards</h2>
+            <div id="community-cards" class="hand"></div>
+
+            <h2>Your Hand</h2>
+            <div id="player-cards" class="hand"></div>
+        </section>
+
+        <p id="message" aria-live="polite">Deal your first hand!</p>
+
+        <section id="controls">
+        <button id="deal">Deal</button>
+        <button id="fold" disabled>Fold</button>
+        <button id="play" disabled>Play</button>
+        </section>
+
+        <section id="instructions">
+            <h2>How to Play:</h2>
+            <p>This is basic Texas Hold 'em style poker.</p>
+            <p>Win a hand to unlock one number.</p>
+            <p>You can fold once per level before playing.</p>
+            <p>Win three hands in a row to unlock a bonus number!</p>
+            <p>Lose, and your entire phone number resets.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

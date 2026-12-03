@@ -1,0 +1,154 @@
+
+body {
+    background-color: #0f0f0f;
+    color: white;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: rgb(174, 24, 24);
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+header p {
+    margin: 5px;
+}
+
+main {
+    max-width: 800px;
+    margin: auto;
+}
+
+#phone {
+    background-color: #292929;
+    border: 1px solid rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 10px;
+    margin: 20px auto;
+}
+
+#phone-number {
+    font-size: 30px;
+    letter-spacing: 4px;
+}
+
+#digit {
+    width: 40px;
+    padding: 8px;
+    font-size: 22px;
+    text-align: center;
+}
+
+#stats {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+#poker-table {
+    background-color: #14532d;
+    border: 8px solid #63432b;
+    border-radius: 40px;
+    padding: 20px;
+    margin: 20px auto;
+}
+
+.hand {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    min-height: 90px;
+}
+
+.card {
+    background-color: white;
+    color: black;
+    width: 65px;
+    height: 90px;
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size: 26px;
+    font-weight: bold;
+    box-shadow: 2px 3px 5px #0005;
+}
+
+.red {
+    color: #c51d32;
+}
+
+.hidden-card {
+    background-color: rgb(146, 0, 0);
+    color: white;
+    border: 2px solid white;
+    box-sizing: border-box;
+}
+
+#opponent-clue {
+    color: #ffc039;
+    font-style: italic;
+}
+
+button {
+    background-color: rgb(158, 0, 0);
+    color: rgb(255, 255, 255);
+    border: none;
+    border-radius: 5px;
+    padding: 12px 20px;
+    margin: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+    background-color: rgb(255, 169, 78);
+}
+
+button:disabled {
+    background-color: #3a3a3a;
+    color: #ffffff;
+    cursor: not-allowed;
+}
+
+#message {
+    font-size: 18px;
+    min-height: 45px;
+}
+
+#instructions {
+    margin-top: 30px;
+    color: #ffffff;
+    line-height: 1.5;
+}
+
+@media (max-width: 500px) {
+    .card {
+        width: 44px;
+        height: 65px;
+        font-size: 20px;
+    }
+
+    #phone-number {
+        font-size: 23px;
+        letter-spacing: 2px;
+    }
+
+    #stats {
+        gap: 15px;
+    }
+
+    #poker-table {
+        padding: 10px;
+    }
+}
