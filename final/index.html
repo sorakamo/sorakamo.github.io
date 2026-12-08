@@ -32,13 +32,17 @@
         <section id="stats">
             <p>Level: <span id="level">1</span></p>
             <p>Streak: <span id="streak">0</span></p>
-            <p>Folds Left: <span id="folds">1</span></p>
+            <p>Your Chips: <span id="chips">100</span></p>
         </section>
 
         <section id="poker-table">
             <h2>Opponent</h2>
+            <p>Chips: <span id="opponent-chips">100</span></p>
             <p id="opponent-clue"></p>
             <div id="opponent-cards" class="hand"></div>
+
+            <h2>Pot: <span id="pot">0</span> Chips</h2>
+            <p id="stage">Waiting for deal</p>
 
             <h2>Community Cards</h2>
             <div id="community-cards" class="hand"></div>
@@ -50,18 +54,26 @@
         <p id="message" aria-live="polite">Deal your first hand!</p>
 
         <section id="controls">
-        <button id="deal">Deal</button>
-        <button id="fold" disabled>Fold</button>
-        <button id="play" disabled>Play</button>
+            <button id="deal">Deal</button>
+            <button id="check" disabled>Check</button>
+            <button id="bet" disabled>Bet</button>
+            <button id="call" disabled>Call</button>
+            <button id="raise" disabled>Raise</button>
+            <button id="fold" disabled>Fold</button>
         </section>
 
         <section id="instructions">
             <h2>How to Play:</h2>
             <p>This is basic Texas Hold 'em style poker.</p>
-            <p>Win a hand to unlock one number.</p>
-            <p>You can fold once per level before playing.</p>
-            <p>Win three hands in a row to unlock a bonus number!</p>
-            <p>Lose, and your entire phone number resets.</p>
+            <p>You start with 100 chips.</p>
+            <p>Each hand costs 5 chips to enter.</p>
+            <p>Check, bet, call, raise, or fold during each betting round.</p>
+            <p>Win or make your opponent fold to unlock one number.</p>
+            <p>Win twice in a row to unlock a bonus number!</p>
+            <p>Before level 5, if you lose you only lose one number.</p>
+            <p>After level 5, if you lose you lose all the numbers you've entered.</p>
+            <p>Run out of chips, and your entire phone number resets.</p>
+            <p>Good luck!</p>
         </section>
     </main>
 

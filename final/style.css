@@ -5,21 +5,23 @@ body {
     font-family: Arial, sans-serif;
     text-align: center;
     margin: 0;
-    padding: 20px;
+    padding: 8px;
 }
 
 h1 {
     color: rgb(174, 24, 24);
-    font-size: 42px;
-    margin-bottom: 10px;
+    font-size: 32px;
+    margin: 5px 0;
 }
 
 h2 {
-    font-size: 20px;
+    font-size: 16px;
+    margin: 5px 0;
 }
 
 header p {
-    margin: 5px;
+    margin: 4px;
+    font-size: 14px;
 }
 
 main {
@@ -29,21 +31,22 @@ main {
 
 #phone {
     background-color: #292929;
-    border: 1px solid rgb(255, 255, 255);
+    border: 1px solid white;
     border-radius: 10px;
-    padding: 10px;
-    margin: 20px auto;
+    padding: 6px;
+    margin: 8px auto;
 }
 
 #phone-number {
-    font-size: 30px;
-    letter-spacing: 4px;
+    font-size: 24px;
+    letter-spacing: 3px;
+    margin: 6px;
 }
 
 #digit {
-    width: 40px;
-    padding: 8px;
-    font-size: 22px;
+    width: 30px;
+    padding: 4px;
+    font-size: 18px;
     text-align: center;
 }
 
@@ -51,35 +54,72 @@ main {
     display: flex;
     justify-content: center;
     flex-wrap: wrap;
-    gap: 30px;
+    gap: 15px;
+}
+
+#stats p {
+    background-color: #292929;
+    border-radius: 5px;
+    padding: 6px 12px;
+    margin: 0;
+    font-size: 14px;
+}
+
+#level, #streak, #chips {
+    color: #ffc039;
+    font-weight: bold;
 }
 
 #poker-table {
     background-color: #14532d;
-    border: 8px solid #63432b;
-    border-radius: 40px;
-    padding: 20px;
-    margin: 20px auto;
+    border: 6px solid #63432b;
+    border-radius: 30px;
+    padding: 8px;
+    margin: 8px auto;
+}
+
+#poker-table p {
+    margin: 4px;
+    font-size: 14px;
+}
+
+#pot {
+    color: #ffc039;
+    font-size: 20px;
+}
+
+#opponent-chips {
+    color: #ffc039;
+    font-weight: bold;
+}
+
+#stage {
+    background-color: #0d3820;
+    border-radius: 5px;
+    padding: 4px 10px;
+    display: inline-block;
+    font-weight: bold;
 }
 
 .hand {
     display: flex;
     justify-content: center;
-    gap: 8px;
-    min-height: 90px;
+    gap: 6px;
+    min-height: 58px;
+    margin: 4px 0;
 }
 
 .card {
     background-color: white;
     color: black;
-    width: 65px;
-    height: 90px;
-    border-radius: 6px;
+    width: 44px;
+    height: 58px;
+    border-radius: 5px;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    font-size: 26px;
+    font-size: 19px;
     font-weight: bold;
     box-shadow: 2px 3px 5px #0005;
 }
@@ -98,57 +138,109 @@ main {
 #opponent-clue {
     color: #ffc039;
     font-style: italic;
+    min-height: 16px;
+}
+
+#controls {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 4px;
 }
 
 button {
     background-color: rgb(158, 0, 0);
-    color: rgb(255, 255, 255);
+    color: white;
     border: none;
     border-radius: 5px;
-    padding: 12px 20px;
-    margin: 5px;
-    font-size: 16px;
+    padding: 8px 14px;
+    margin: 3px;
+    font-size: 14px;
     cursor: pointer;
 }
 
 button:hover:not(:disabled) {
     background-color: rgb(255, 169, 78);
+    color: black;
 }
 
 button:disabled {
     background-color: #3a3a3a;
-    color: #ffffff;
+    color: #b0b0b0;
     cursor: not-allowed;
 }
 
+button:focus-visible,
+input:focus-visible {
+    outline: 3px solid #ffc039;
+    outline-offset: 3px;
+}
+
+#deal {
+    background-color: #14532d;
+}
+
+#deal:hover:not(:disabled) {
+    background-color: #247a46;
+    color: white;
+}
+
+#deal:disabled {
+    background-color: #3a3a3a;
+}
+
 #message {
-    font-size: 18px;
-    min-height: 45px;
+    font-size: 14px;
+    min-height: 20px;
+    line-height: 1.4;
+    background-color: #292929;
+    border-radius: 5px;
+    padding: 8px;
+    margin: 8px 0;
 }
 
 #instructions {
-    margin-top: 30px;
-    color: #ffffff;
+    margin-top: 20px;
+    color: white;
+    font-size: 14px;
     line-height: 1.5;
 }
 
+#instructions p {
+    margin: 5px;
+}
+
 @media (max-width: 500px) {
+    body {
+        padding: 5px;
+    }
+
     .card {
-        width: 44px;
-        height: 65px;
-        font-size: 20px;
+        width: 38px;
+        height: 52px;
+        font-size: 17px;
+    }
+
+    .hand {
+        gap: 4px;
+        min-height: 52px;
     }
 
     #phone-number {
-        font-size: 23px;
+        font-size: 22px;
         letter-spacing: 2px;
     }
 
     #stats {
-        gap: 15px;
+        gap: 5px;
     }
 
     #poker-table {
-        padding: 10px;
+        padding: 5px;
+    }
+
+    button {
+        padding: 8px 10px;
+        font-size: 13px;
     }
 }
